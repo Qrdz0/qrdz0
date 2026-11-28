@@ -1,24 +1,39 @@
 ### Hey, I'm Qrdz
 
-Full-Stack Developer and Founder. I build fast, secure web applications and local-first AI tools. I use AI to accelerate my workflow, but I focus heavily on understanding the underlying engineering, security, and database architecture.
+Full-stack developer and founder of **VibeCode Labs**. I build web apps in plain Node.js, SQLite and vanilla JavaScript, with a focus on security and privacy. I use AI to work faster, and I make sure I understand the engineering, security and database design underneath.
 
-#### What I'm Building
-- **VibeCode Labs** - Founder & Developer: An agency building GDPR-compliant websites and custom client dashboards for local businesses. Sites are optimized for mobile with fully self-hosted assets.
-- **SiteAudit** - A headless browser compliance scanner that detects GDPR, legal, and mobile risks for business websites. Built with Node.js and Puppeteer.
-- **Moneyium** - A secure, full-stack virtual economy platform. Features serialized items, anti-dupe SQL transactions, and a custom test suite.
-- **AI Tooling** - Building local AI interfaces (tinygpt) and PC automation CLI agents using Ollama.
-- **Game Development** - Developing Roblox experiences with advanced custom physics and AI pathfinding.
+**Portfolio:** [qrdz.wtf](https://qrdz.wtf) · **Email:** [hello@qrdz.wtf](mailto:hello@qrdz.wtf)
 
-#### Community & Leadership
-**Senior Moderator @ Hexium:** Managing and moderating a massive community with 12k+ onsite users and ~9k on Discord.
+#### VibeCode Labs
 
-#### Tech Stack
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![Luau](https://img.shields.io/badge/Luau-0000FF?style=for-the-badge&logo=roblox&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ai&logoColor=white)
+An independent studio building websites for local businesses in Belgium: hand-written HTML, CSS and JavaScript, self-hosted fonts, no tracking. Site coming soon at vibecodelabs.be.
 
-#### How to reach me
+#### Projects
+
+- **[SiteAudit](https://github.com/Qrdz0/SiteAudit)**: a GDPR and mobile compliance scanner. It loads a site in headless Chrome and flags Google Fonts requests, missing legal page links and a missing viewport tag. Node.js, Express, Puppeteer.
+- **[Moneyium](https://github.com/Qrdz0/moneyium)**: an educational Roblox revival sandbox for learning backend security. bcrypt auth, race-safe SQLite transactions for the economy and trades, Vitest and Supertest tests.
+- **Aim Trainer** (private): a browser aim trainer with a server-verified leaderboard. Demo coming soon.
+- **AI tooling**: local AI interfaces and CLI tools running on Ollama.
+- **Game development**: Roblox experiences written in Luau.
+
+#### Community
+
+**Senior Moderator @ Hexium**: moderating a community of 12k+ users on the site and about 9k on Discord.
+
+#### Stack
+
+![Node.js](https://img.shields.io/badge/Node.js-3f3f46?style=flat-square&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-3f3f46?style=flat-square&logo=express&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-3f3f46?style=flat-square&logo=javascript&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-3f3f46?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-3f3f46?style=flat-square&logo=css&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-3f3f46?style=flat-square&logo=sqlite&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3f3f46?style=flat-square&logo=python&logoColor=white)
+![Luau](https://img.shields.io/badge/Luau-3f3f46?style=flat-square&logo=roblox&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-3f3f46?style=flat-square&logo=ollama&logoColor=white)
+![Puppeteer](https://img.shields.io/badge/Puppeteer-3f3f46?style=flat-square&logo=puppeteer&logoColor=white)
+
+#### Reach me
+
+- **Email:** hello@qrdz.wtf
 - **Discord:** qrdz
